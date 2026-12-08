@@ -24,6 +24,7 @@ This is a queuing model in which the arrival is Marcovian and departure distribu
  
 ## Program
 ![image](https://github.com/ramjan1729/Single-server-infinite-capacity---Markov-Model/assets/103921593/5f1fd58d-5929-4c51-89ea-4cef009e5bad)
+```
 arr_time = float(input("Enter the mean inter arrival time of objects from Feeder (in secs): "))
 ser_time = float(input("Enter the mean inter service time of Lathe Machine (in secs) : "))
 Robot_time = float(input("Enter the Additional time taken for the Robot (in secs) : "))
@@ -51,7 +52,7 @@ if (lam < mu):
 else:
     print("Warning! Objects Over flow will happen in the conveyor")
     print("--------------------------------------------------------------")
-    
+ ```   
 ## Output :
 
 <img width="623" height="331" alt="image" src="https://github.com/user-attachments/assets/f0ef8840-ffef-4c9d-9184-ee94989eaf2b" />
